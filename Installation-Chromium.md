@@ -22,11 +22,15 @@ Paket `siedler-sammel-finder-<version>-chromium.zip` aus den
 2. **Entwicklermodus** oben rechts einschalten.
 3. **Entpackte Erweiterung laden** → Ordner auswählen.
 
-## Opera
+## Opera und Opera GX
 
 1. `opera://extensions` öffnen.
 2. **Entwicklermodus** einschalten.
 3. **Entpackte Erweiterung laden** → Ordner auswählen.
+
+Opera und Opera GX nutzen dieselbe Technik wie Chrome; getestet mit **Opera 143**
+(Sammel-Hash → Markerbild, Nicht-Sammel-Hash → unverändert). Sobald die Erweiterung
+im Chrome Web Store liegt, lässt sie sich in Opera auch von dort installieren.
 
 ## Vivaldi
 

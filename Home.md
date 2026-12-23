@@ -32,6 +32,7 @@ nichts automatisch geklickt oder eingesammelt.
 | [[Problembehandlung]] | wenn nichts erscheint |
 | [[Datenschutz]] | was die Erweiterung nicht tut |
 | [[Selbst-bauen]] | bauen, testen, Liste pflegen |
+| [[Veröffentlichung]] | was für die Browser-Stores nötig ist |
 | [[Changelog]] | Versionsverlauf |
 
 Dokumentation als Webseite: <https://smartonaut.github.io/siedler-sammel-finder/>

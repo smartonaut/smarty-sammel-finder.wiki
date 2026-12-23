@@ -9,6 +9,7 @@
 * [[Problembehandlung]]
 * [[Datenschutz]]
 * [[Selbst-bauen]]
+* [[Veröffentlichung]]
 * [[Changelog]]
 
 [Downloads](https://github.com/smartonaut/siedler-sammel-finder/releases) ·
