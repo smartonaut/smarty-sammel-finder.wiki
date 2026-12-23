@@ -30,7 +30,7 @@ deshalb stehen in der Liste deutlich mehr Einträge als Typen.
 ## Vollständigkeit
 
 Die Liste wächst mit jeder Gegenprobe; aktuell **56 Kennungen**. Fehlt etwas auf
-deiner Karte, hilft ein [Issue](https://github.com/smartonaut/siedler-sammel-finder/issues)
+deiner Karte, hilft ein [Issue](https://github.com/smartonaut/smarty-sammel-finder/issues)
 mit der Angabe, welches Objekt gemeint ist.
 
 Ein nicht gelistetes Objekt bleibt einfach unverändert. Ein **falsch** gelistetes

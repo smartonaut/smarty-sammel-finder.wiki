@@ -1,7 +1,7 @@
 # Installation in Chrome, Edge, Brave, Opera und Vivaldi
 
-Paket `siedler-sammel-finder-<version>-chromium.zip` aus den
-[Releases](https://github.com/smartonaut/siedler-sammel-finder/releases) entpacken.
+Paket `smarty-sammel-finder-<version>-chromium.zip` aus den
+[Releases](https://github.com/smartonaut/smarty-sammel-finder/releases) entpacken.
 
 ## Chrome
 

@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.3
+
+* Name: **Smarty Sammel Finder** (Kurzform SmaSamFin).
+* Opera 143 per Ende-zu-Ende-Test belegt, Opera GX dokumentiert.
+* Anleitung zur Veroeffentlichung in den Browser-Stores.
+
 ## 1.0.2
 
 * Popup nennt den Entwickler des Originals (Michał Sobkiewicz / Pinky) mit Link.

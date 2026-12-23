@@ -1,7 +1,7 @@
 # Installation
 
 Ein Paket, mehrere Browser. Downloads immer aus den
-[Releases](https://github.com/smartonaut/siedler-sammel-finder/releases):
+[Releases](https://github.com/smartonaut/smarty-sammel-finder/releases):
 
 | Browser | Paket | Anleitung |
 |---|---|---|

@@ -4,8 +4,8 @@ Die Pakete entstehen mit `python3 build.py`:
 
 | Paket | Ziel-Store |
 |---|---|
-| `dist/siedler-sammel-finder-<v>-chromium.zip` | Chrome Web Store, Microsoft Edge Add-ons, Opera Add-ons |
-| `dist/siedler-sammel-finder-<v>-firefox.zip` | addons.mozilla.org (AMO) |
+| `dist/smarty-sammel-finder-<v>-chromium.zip` | Chrome Web Store, Microsoft Edge Add-ons, Opera Add-ons |
+| `dist/smarty-sammel-finder-<v>-firefox.zip` | addons.mozilla.org (AMO) |
 
 Opera, Edge, Brave und Vivaldi nehmen dasselbe ZIP wie Chrome — dieselbe
 Manifest-V3-Fassung. Opera GX nutzt dieselbe Technik.
@@ -16,7 +16,7 @@ Manifest-V3-Fassung. Opera GX nutzt dieselbe Technik.
 * ZIP mit `manifest.json` im Wurzelverzeichnis
 * Kurz- und Langbeschreibung sowie mindestens ein Screenshot
 * Datenschutzerklärung als URL:
-  <https://smartonaut.github.io/siedler-sammel-finder/datenschutz.html>
+  <https://smartonaut.github.io/smarty-sammel-finder/datenschutz.html>
 * Begründung der Berechtigungen (siehe unten)
 
 ## Begründung der Berechtigungen

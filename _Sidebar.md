@@ -1,4 +1,4 @@
-**Siedler Sammel-Finder**
+**Smarty Sammel Finder**
 
 * [[Home]]
 * [[Installation]]
@@ -12,6 +12,6 @@
 * [[Veröffentlichung]]
 * [[Changelog]]
 
-[Downloads](https://github.com/smartonaut/siedler-sammel-finder/releases) ·
-[Web-Doku](https://smartonaut.github.io/siedler-sammel-finder/)
+[Downloads](https://github.com/smartonaut/smarty-sammel-finder/releases) ·
+[Web-Doku](https://smartonaut.github.io/smarty-sammel-finder/)
 

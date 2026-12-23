@@ -1,4 +1,4 @@
-# Siedler Sammel-Finder
+# Smarty Sammel Finder
 
 **Sammelobjekte in Die Siedler Online finden, ohne die Karte abzusuchen.**
 
@@ -15,7 +15,7 @@ nichts automatisch geklickt oder eingesammelt.
 
 ## Schnellstart
 
-1. Paket herunterladen: [Releases](https://github.com/smartonaut/siedler-sammel-finder/releases)
+1. Paket herunterladen: [Releases](https://github.com/smartonaut/smarty-sammel-finder/releases)
 2. Entpacken und als entpackte Erweiterung laden →
    [[Installation-Chromium|Chrome, Edge, Brave, Opera]] oder [[Installation-Firefox|Firefox]]
 3. Spiel starten. Fertig — der Schalter im Popup schaltet den Marker jederzeit aus.
@@ -35,7 +35,7 @@ nichts automatisch geklickt oder eingesammelt.
 | [[Veröffentlichung]] | was für die Browser-Stores nötig ist |
 | [[Changelog]] | Versionsverlauf |
 
-Dokumentation als Webseite: <https://smartonaut.github.io/siedler-sammel-finder/>
+Dokumentation als Webseite: <https://smartonaut.github.io/smarty-sammel-finder/>
 
 ## Kein offizielles Werkzeug
 

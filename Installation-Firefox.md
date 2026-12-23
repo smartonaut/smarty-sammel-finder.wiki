@@ -5,8 +5,8 @@ Einstieg reicht die temporäre Installation — sie gilt bis zum Neustart.
 
 ## Temporär
 
-1. `siedler-sammel-finder-<version>-firefox.zip` aus den
-   [Releases](https://github.com/smartonaut/siedler-sammel-finder/releases) entpacken.
+1. `smarty-sammel-finder-<version>-firefox.zip` aus den
+   [Releases](https://github.com/smartonaut/smarty-sammel-finder/releases) entpacken.
 2. `about:debugging#/runtime/this-firefox` öffnen.
 3. **Temporäre Erweiterung laden …** anklicken.
 4. Im Ordner die Datei `manifest.json` auswählen.
